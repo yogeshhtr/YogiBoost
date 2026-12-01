@@ -44,7 +44,7 @@ against itself over months, and cleans honestly. No ads, no account, **no intern
 29. Cameras: megapixels, flash and OIS per lens
 30. **Software**: Android and API level, **security patch with its age**, 🆕 **Google Play system update (Mainline)**,
     build, build date, kernel, bootloader, baseband, A/B seamless updates, Treble, WebView, Play services, Play Store
-31. All sensors and 17 hardware features (NFC, eSIM, StrongBox, IR, UWB-class radios…)
+31. All sensors and 17 hardware features (NFC, eSIM, StrongBox, infrared, OTG…)
 
 ## 🛡️ Security
 32. 🆕 **Integrity verdict** (Strong / Device / Basic / Failed) built from real evidence
